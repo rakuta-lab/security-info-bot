@@ -1,19 +1,5 @@
 {
   "seen_ids": [
-    "msrc_sug:a0e391dd0abeb333",
-    "msrc_sug:d1d68c1a3cf551a3",
-    "msrc_sug:3309f62418c32eba",
-    "msrc_sug:3d2d1bb9f0d4b330",
-    "msrc_sug:5a22330ec016c175",
-    "msrc_sug:d1908dc78240e7e5",
-    "msrc_sug:0cd24ba47071b3d0",
-    "msrc_sug:6378a66d52dcc98e",
-    "msrc_sug:cc98a916cb3ef3ed",
-    "msrc_sug:f4069a68205de958",
-    "msrc_sug:050847a83ac24315",
-    "msrc_sug:bee4e0ebf373f87f",
-    "msrc_sug:4ab1c8d324902552",
-    "msrc_sug:bf656f8178b2f67f",
     "msrc_sug:bc46829da4bcf41f",
     "msrc_sug:e8ab52afffe533ae",
     "msrc_sug:ef9e206daad43dcf",
@@ -4999,7 +4985,21 @@
     "scannet_security:2346d7b5c8f1b184",
     "scannet_security:b94ea56102521eff",
     "jvn_new:3f1de4f86bbaee41",
-    "jvn_new:add6efc4c1bc4bdd"
+    "jvn_new:add6efc4c1bc4bdd",
+    "scannet_security:01db4b668e7cc279",
+    "scannet_security:54b4c21001506a32",
+    "scannet_security:71ed3c4dd4983255",
+    "scannet_security:2ad8796d3d664ee1",
+    "scannet_security:f053213dbafa74c9",
+    "scannet_security:6e6af5dd56268c26",
+    "scannet_security:17ac9a9598c773d7",
+    "scannet_security:fc14cd5c0057e79f",
+    "scannet_security:ba066aa06c083b46",
+    "scannet_security:d5e3a04dfe9d9011",
+    "scannet_security:4818fa94392541b3",
+    "scannet_security:b2480e05fa1a2226",
+    "scannet_security:63fb00eb69a7a824",
+    "scannet_security:1bdf9ecdfa63f643"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
@@ -5007,12 +5007,12 @@
       "last_modified": "Sun, 29 Nov 2026 08:00:32 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"921e169d037158ad7a73bd688bbba24a9038c6da\"",
-      "last_modified": "Fri, 27 Nov 2026 03:00:09 GMT"
+      "etag": "\"49f7932bae7bed952a9afbb2c8f1c83002f1bf23\"",
+      "last_modified": "Mon, 30 Nov 2026 00:00:08 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"477c-6613be62df440\"",
-      "last_modified": "Fri, 27 Nov 2026 06:09:13 GMT"
+      "etag": "\"477c-66173a171ff80\"",
+      "last_modified": "Mon, 30 Nov 2026 00:38:38 GMT"
     },
     "https://www.ipa.go.jp/security/alert-rss.rdf": {
       "last_modified": "Tue, 24 Nov 2026 02:32:56 GMT"
