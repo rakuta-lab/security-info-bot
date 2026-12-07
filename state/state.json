@@ -1,15 +1,5 @@
 {
   "seen_ids": [
-    "msrc_sug:b5ac7d662baa778f",
-    "msrc_sug:6c6a218cbf5f7d83",
-    "msrc_sug:d85a467b688a64b0",
-    "msrc_sug:33fbb46a8d6bba2d",
-    "msrc_sug:8f849726f62bf784",
-    "msrc_sug:2a078760b31b268a",
-    "msrc_sug:ad5f4663721cfb2f",
-    "msrc_sug:e4d7728f3846ddb3",
-    "msrc_sug:cf61b7287daa33bc",
-    "msrc_sug:33213145d96fc255",
     "msrc_sug:ad93d75374daf231",
     "msrc_sug:e793e960b062b6ba",
     "msrc_sug:c7c0251fcee04cd3",
@@ -4999,7 +4989,17 @@
     "scannet_security:43c30ee3e10d77ab",
     "scannet_security:63df1f50b6ab31db",
     "scannet_security:78d73999ccd80cf7",
-    "scannet_security:47eab50041a428b5"
+    "scannet_security:47eab50041a428b5",
+    "scannet_security:3c6cf2bdcf215d59",
+    "scannet_security:951a57869d306193",
+    "scannet_security:45c4e5b699f48399",
+    "scannet_security:75da4b017b8eafba",
+    "scannet_security:044e19e779fb63f2",
+    "scannet_security:8e6475a9b3143301",
+    "scannet_security:2cd3b87f33408c9a",
+    "scannet_security:ee5bab60b9d2828f",
+    "scannet_security:efc0eb259d1e5d48",
+    "scannet_security:a29e9ae6aff5d01f"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
