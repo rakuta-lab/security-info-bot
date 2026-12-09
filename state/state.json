@@ -1,7 +1,5 @@
 {
   "seen_ids": [
-    "jvn_new:14472c176211bad3",
-    "jvn_new:42b85c42e45db202",
     "jvn_new:fc6376bd2b180b69",
     "jvn_new:ee4385268e69fb87",
     "jvn_new:5411eca8108c4ffb",
@@ -4999,12 +4997,14 @@
     "scannet_security:a7a047b120e4eaa5",
     "scannet_security:2f116f0c01c8b372",
     "scannet_security:6fa7825b55856768",
-    "scannet_security:72f180e220049d3d"
+    "scannet_security:72f180e220049d3d",
+    "jvn_new:42220f564fdfa192",
+    "jvn_new:a2e8d5e7447c0bce"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
-      "etag": "\"1184a0-6622aa99c3880\"",
-      "last_modified": "Wed, 09 Dec 2026 03:00:34 GMT"
+      "etag": "\"117cf0-6622eda6f2a40\"",
+      "last_modified": "Wed, 09 Dec 2026 08:00:33 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
       "etag": "\"7d8619423c68a904e078d5bc06703986f34d38e2\"",
