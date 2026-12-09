@@ -1,34 +1,5 @@
 {
   "seen_ids": [
-    "jvn_new:a359570ec81f89c0",
-    "jvn_new:39991e986970eed2",
-    "jvn_new:5db4ed8dbdc171db",
-    "jvn_new:22f91b7c49ac52f1",
-    "jvn_new:78ab2c09965f8278",
-    "jvn_new:767874b9df3a7df3",
-    "jvn_new:ebcc00b98c35aee5",
-    "jvn_new:7efb37294175cb4d",
-    "jvn_new:b644032b03ec726f",
-    "jvn_new:67797841c2898638",
-    "jvn_new:24ef39c803429d8b",
-    "jvn_new:f3a8d457b49cd0d1",
-    "jvn_new:257a5b2822cfd9e1",
-    "jvn_new:231810334ae8db1b",
-    "jvn_new:229e94c5cbc11068",
-    "jvn_new:392abd15f4eb103e",
-    "jvn_new:3e75ae2d6685c339",
-    "jvn_new:9ec2d6d8b9d05906",
-    "jvn_new:a74c6e503983b1d4",
-    "jvn_new:fc4684b42b32a4a7",
-    "jvn_new:8f8eee49bed0f67e",
-    "jvn_new:01dca4533416bbdb",
-    "jvn_new:15a92bd965b20bd5",
-    "jvn_new:bf6efc552c44fcc9",
-    "jvn_new:c7da1939c53f24b2",
-    "jvn_new:5f8d4afb6dcdab87",
-    "jvn_new:2320cf098b1e7da8",
-    "jvn_new:4256eb05d74ecb7b",
-    "jvn_new:2d2969497453daf0",
     "jvn_new:14472c176211bad3",
     "jvn_new:42b85c42e45db202",
     "jvn_new:fc6376bd2b180b69",
@@ -4999,23 +4970,52 @@
     "jvn_new:e01753d96ec07e41",
     "jvn_advisory:1a26099f73f8d809",
     "jvn_advisory:0c7b78bcb3358744",
-    "jvn_advisory:a932a1bde68fb205"
+    "jvn_advisory:a932a1bde68fb205",
+    "jvn_advisory:dfc7c689bf25f1fb",
+    "jvn_advisory:0e5bcf81b1c4146f",
+    "jvn_advisory:ab3165af22b67748",
+    "jvn_advisory:d4d177a019c50b4d",
+    "jpcert:b6ab3090baa229ea",
+    "jpcert:9c6407e4d70c0b4e",
+    "jpcert:1a7146a2ebb173a5",
+    "jpcert:1143284a478a3f7e",
+    "jpcert:3074d5b676b1168e",
+    "jpcert:77299a5f87d89df4",
+    "jpcert:b294d5ab8e194bf3",
+    "jpcert:3b0f13db69289a9c",
+    "jpcert:51a8e6b361fe2aff",
+    "jpcert:0f081df18b80c3bc",
+    "jpcert:534664dbc0f0cb93",
+    "jpcert:006a0ef517fcca5e",
+    "jpcert:3e6e9c79f10108eb",
+    "ipa_alert:dfbe9e94322a4904",
+    "ipa_alert:d9aad5534724188b",
+    "scannet_security:70db3114ad4c8d00",
+    "scannet_security:529022006e21de7a",
+    "scannet_security:b10b018c56071b41",
+    "scannet_security:c6eaa26c58d86b5a",
+    "scannet_security:cc391fb6b61f8467",
+    "scannet_security:8a6648e0c60e409c",
+    "scannet_security:a7a047b120e4eaa5",
+    "scannet_security:2f116f0c01c8b372",
+    "scannet_security:6fa7825b55856768",
+    "scannet_security:72f180e220049d3d"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
-      "etag": "\"1184a0-6621abc97ca40\"",
-      "last_modified": "Tue, 08 Dec 2026 08:00:33 GMT"
+      "etag": "\"1184a0-6622aa99c3880\"",
+      "last_modified": "Wed, 09 Dec 2026 03:00:34 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"fc436dc32cdd8f26deb4c15bcba41543b55e9ed8\"",
-      "last_modified": "Tue, 08 Dec 2026 06:30:07 GMT"
+      "etag": "\"7d8619423c68a904e078d5bc06703986f34d38e2\"",
+      "last_modified": "Wed, 09 Dec 2026 05:00:03 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"35f9-6621ae6cb0340\"",
-      "last_modified": "Tue, 08 Dec 2026 08:12:21 GMT"
+      "etag": "\"2ce1-6622cb761ffc0\"",
+      "last_modified": "Wed, 09 Dec 2026 05:27:35 GMT"
     },
     "https://www.ipa.go.jp/security/alert-rss.rdf": {
-      "last_modified": "Tue, 01 Dec 2026 05:02:47 GMT"
+      "last_modified": "Wed, 09 Dec 2026 03:03:36 GMT"
     },
     "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": {
       "etag": "\"1c53a9-6607c919f18b0\"",
@@ -5051,5 +5051,5 @@
     }
   },
   "digest_queue": [],
-  "last_digest_date": "2026-12-08"
+  "last_digest_date": "2026-12-09"
 }
