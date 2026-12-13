@@ -5003,8 +5003,8 @@
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
-      "etag": "\"e4ba5-6627b2108fac0\"",
-      "last_modified": "Sun, 13 Dec 2026 03:00:35 GMT"
+      "etag": "\"e4ba5-6627f51ccaa40\"",
+      "last_modified": "Sun, 13 Dec 2026 08:00:33 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
       "etag": "\"f12803eff5de7c924c963942d3bf7b58a49808d2\"",
