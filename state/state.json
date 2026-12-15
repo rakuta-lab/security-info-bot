@@ -1,21 +1,5 @@
 {
   "seen_ids": [
-    "msrc_sug:5b0b78059b19e9d7",
-    "msrc_sug:991eda6c28fc88f3",
-    "msrc_sug:22986fca0dc0b3c4",
-    "msrc_sug:4f2e695ad55165ea",
-    "msrc_sug:ee6d577c91952648",
-    "msrc_sug:4a9ef6b6cc00b564",
-    "msrc_sug:745f627b39e4caf7",
-    "msrc_sug:0e21bfc06e2e3b85",
-    "msrc_sug:84e16866df9358ff",
-    "msrc_sug:bbfe0426a93b74d6",
-    "msrc_sug:9a98bb664d74da74",
-    "msrc_sug:7066214e943bd43d",
-    "msrc_sug:0515778e7112d0e6",
-    "msrc_sug:581a4dc38b735cbf",
-    "msrc_sug:70b2f63d3a774e94",
-    "msrc_sug:ec332f4b968dcd9c",
     "msrc_sug:6f3b6db5408df43a",
     "msrc_sug:bd27b5bbc7f1373a",
     "msrc_sug:528b9399ca1de9e0",
@@ -4999,20 +4983,36 @@
     "scannet_security:42a641e1fa90741c",
     "scannet_security:3b30699eda099fe8",
     "scannet_security:74c54e327abe0aa8",
-    "scannet_security:baff49c892c472e4"
+    "scannet_security:baff49c892c472e4",
+    "scannet_security:3d3b4caafbf09e7b",
+    "scannet_security:5cce548baed26552",
+    "scannet_security:2503ce94dab954d0",
+    "scannet_security:22ad17bdc7a0ec90",
+    "scannet_security:8f47c2cd3f143f34",
+    "scannet_security:f732b92884ae75db",
+    "scannet_security:3e5eff5586cf61ba",
+    "scannet_security:e4e32440b94f88e2",
+    "scannet_security:1a18efdf7cee9f2e",
+    "scannet_security:a6db90d8d2f56974",
+    "scannet_security:8564f1e63562097b",
+    "scannet_security:1156d6ea3f582735",
+    "scannet_security:69a2a2c42583843f",
+    "scannet_security:b330127aae8bbc26",
+    "scannet_security:0444aa6ed7bfb625",
+    "scannet_security:02cb67241e4c4343"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
-      "etag": "\"eb550-662936f764380\"",
-      "last_modified": "Mon, 14 Dec 2026 08:00:30 GMT"
+      "etag": "\"eb550-662a35c6b6f80\"",
+      "last_modified": "Tue, 15 Dec 2026 03:00:30 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
       "etag": "\"30d4187257805539d9305217ccc783570899b1ea\"",
       "last_modified": "Mon, 14 Dec 2026 03:00:07 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"2ce8-6629329c8bd40\"",
-      "last_modified": "Mon, 14 Dec 2026 07:41:01 GMT"
+      "etag": "\"2ce8-662a4d15dadc0\"",
+      "last_modified": "Tue, 15 Dec 2026 04:44:47 GMT"
     },
     "https://www.ipa.go.jp/security/alert-rss.rdf": {
       "last_modified": "Fri, 11 Dec 2026 04:34:51 GMT"
