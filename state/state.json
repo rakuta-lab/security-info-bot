@@ -1,22 +1,5 @@
 {
   "seen_ids": [
-    "jvn_new:cffa4160242cc45f",
-    "jvn_new:691e1e4a846895be",
-    "jvn_new:d60def4a19e1d115",
-    "jvn_new:46e926c9a5167416",
-    "jvn_new:c490464cab501759",
-    "jvn_new:929782115469184a",
-    "jvn_new:312caf30074b6579",
-    "jvn_new:b93966bed134511b",
-    "jvn_new:e00f18e702a6caba",
-    "jvn_new:b95718eac2fe1955",
-    "jvn_new:bc21dbfcd3b432d6",
-    "jvn_new:899c0c1cdf4aa190",
-    "jvn_new:aa8f9fe212ed62f8",
-    "jvn_new:5233c07a0ba55f18",
-    "jvn_new:c78ca4a520734ae7",
-    "jvn_new:795bda6bbc7fbb28",
-    "jvn_new:2068aa2962ead652",
     "jvn_new:6003c0220222e17b",
     "jvn_new:42d4493074e26ac3",
     "jvn_new:484987e38da5cd28",
@@ -4999,7 +4982,24 @@
     "jvn_new:bb5933232366bf24",
     "jvn_advisory:8acf2a303ec447bb",
     "jvn_advisory:5d59fb1c55361d6b",
-    "jvn_advisory:6db54452501701f2"
+    "jvn_advisory:6db54452501701f2",
+    "jvn_advisory:bc6832adf5249b6f",
+    "scannet_security:92c3c1bd4a639849",
+    "scannet_security:e6f91ead7790c065",
+    "scannet_security:894b95fa3dd93c0a",
+    "scannet_security:9a912a027ec46531",
+    "scannet_security:9f6a5fe04e2ed7f8",
+    "scannet_security:97abef73dbcee428",
+    "scannet_security:25dcd7e14677e5f5",
+    "scannet_security:051a95fdac38b082",
+    "scannet_security:d299c25378b81225",
+    "scannet_security:f732752f6dbce5ea",
+    "scannet_security:408428249194ee7f",
+    "scannet_security:3b4bc5f2ac98b5d2",
+    "scannet_security:e3f313c52f8283dc",
+    "scannet_security:ba25f7f3821c3631",
+    "scannet_security:d8eb0e3d9dfaf703",
+    "scannet_security:551380dd77da2dd0"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
@@ -5007,12 +5007,12 @@
       "last_modified": "Wed, 16 Dec 2026 08:00:30 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"3025ca5ec4f44cce57a266686fe84d068bf306d4\"",
-      "last_modified": "Wed, 16 Dec 2026 07:00:04 GMT"
+      "etag": "\"89f3ea974c0ad01fef577cf0e92e87765913078e\"",
+      "last_modified": "Thu, 17 Dec 2026 00:30:09 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"4ffb-662bc9d32f4c0\"",
-      "last_modified": "Wed, 16 Dec 2026 09:08:11 GMT"
+      "etag": "\"4ffb-662c9d92fc900\"",
+      "last_modified": "Thu, 17 Dec 2026 00:55:32 GMT"
     },
     "https://www.ipa.go.jp/security/alert-rss.rdf": {
       "last_modified": "Fri, 11 Dec 2026 04:34:51 GMT"
@@ -5050,16 +5050,6 @@
       "last_modified": "Wed, 18 Nov 2026 09:44:33 GMT"
     }
   },
-  "digest_queue": [
-    {
-      "item_id": "jvn_advisory:6db54452501701f2",
-      "source_name": "JVN 脆弱性対策情報",
-      "title": "NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
-      "url": "https://jvn.jp/jp/JVN11335265/",
-      "published_at": "2026-12-16T12:00:00+09:00",
-      "cve_ids": [],
-      "cvss_score": null
-    }
-  ],
-  "last_digest_date": "2026-12-16"
+  "digest_queue": [],
+  "last_digest_date": "2026-12-17"
 }
