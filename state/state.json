@@ -1,17 +1,5 @@
 {
   "seen_ids": [
-    "ipa_alert:35507a7f476afdac",
-    "ipa_alert:882449e54d87164f",
-    "ipa_alert:7ad5b8f6c23a50df",
-    "ipa_alert:c3be6e7d6f7f4b9b",
-    "ipa_alert:a8f5bc8f15f562d2",
-    "ipa_alert:45424d84c7c85684",
-    "ipa_alert:49db0a7add15e447",
-    "ipa_alert:59b7c3ab87d31065",
-    "ipa_alert:4c5f98a79bddfbcb",
-    "ipa_alert:84dbaebc7b01b94e",
-    "ipa_alert:446e456b716702fd",
-    "ipa_alert:ba8008496216b73e",
     "ipa_alert:0a1efac428ab67a4",
     "ipa_alert:304c068d5562e948",
     "ipa_alert:5f1d2eb303f93351",
@@ -4999,7 +4987,19 @@
     "jvn_advisory:ce414dc9c312bc73",
     "jvn_advisory:4d2583067dbbc381",
     "jpcert:651d4598024af9c6",
-    "ipa_alert:175178662f25c9a5"
+    "ipa_alert:175178662f25c9a5",
+    "jvn_advisory:77b4b64416e8f0dd",
+    "scannet_security:9094921a98623a02",
+    "scannet_security:86a426b9b579a977",
+    "scannet_security:48548658ad236727",
+    "scannet_security:307608e5433d8fb2",
+    "scannet_security:e0019b140b12743b",
+    "scannet_security:f72cc77090121101",
+    "scannet_security:518cc2617db98fc6",
+    "scannet_security:150c220601d64314",
+    "scannet_security:fbab982e8b16606f",
+    "scannet_security:306cd43143a77f52",
+    "scannet_security:f97a5b8cce024495"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
@@ -5007,8 +5007,8 @@
       "last_modified": "Thu, 17 Dec 2026 08:00:30 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"d2d9a671c283f5d62b0422cbd92f0f50e429e711\"",
-      "last_modified": "Thu, 17 Dec 2026 03:30:08 GMT"
+      "etag": "\"7af5589f8b5d7543cb39c9b6b7f91ee98b42af0a\"",
+      "last_modified": "Fri, 18 Dec 2026 00:00:26 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
       "etag": "\"5045-662cef1285040\"",
@@ -5050,16 +5050,6 @@
       "last_modified": "Wed, 18 Nov 2026 09:44:33 GMT"
     }
   },
-  "digest_queue": [
-    {
-      "item_id": "jvn_new:a9f6f60f62dcff55",
-      "source_name": "JVN iPedia 新着脆弱性",
-      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）",
-      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048644.html",
-      "published_at": "2026-12-17T16:42+09:00",
-      "cve_ids": [],
-      "cvss_score": null
-    }
-  ],
-  "last_digest_date": "2026-12-17"
+  "digest_queue": [],
+  "last_digest_date": "2026-12-18"
 }
