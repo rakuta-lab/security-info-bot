@@ -1,25 +1,5 @@
 {
   "seen_ids": [
-    "ipa_alert:0a1efac428ab67a4",
-    "ipa_alert:304c068d5562e948",
-    "ipa_alert:5f1d2eb303f93351",
-    "ipa_alert:cf75627b963327ce",
-    "ipa_alert:01e7e4232472e0a6",
-    "ipa_alert:a4ec289accfd4452",
-    "ipa_alert:3a11f05521d96d1b",
-    "cloudflare_status:28c7d5e4ba65b6a2",
-    "cloudflare_status:6451fde4a9dfa712",
-    "cloudflare_status:79f839d4cd892d9b",
-    "aws_status:1c174d74d95fada7",
-    "bleeping_computer:e2ee3ae2fcbaf152",
-    "github_status:9651d6200a433883",
-    "aws_status:15483d4ce1ed3357",
-    "bleeping_computer:0634dbd1b20896e3",
-    "scannet_security:e36f7215ce6709a9",
-    "scannet_security:1d96d67db5bc24cd",
-    "scannet_security:67bc09f22c955671",
-    "scannet_security:4f559c1748fe7a1a",
-    "scannet_security:5bacf22537b63add",
     "scannet_security:ebff0b48bc331e1e",
     "scannet_security:3356cf4e5d761769",
     "scannet_security:c4e2a615f8e730bb",
@@ -4999,23 +4979,43 @@
     "scannet_security:150c220601d64314",
     "scannet_security:fbab982e8b16606f",
     "scannet_security:306cd43143a77f52",
-    "scannet_security:f97a5b8cce024495"
+    "scannet_security:f97a5b8cce024495",
+    "jvn_advisory:b3cb275d63f6e383",
+    "ipa_alert:3268f81144100a49",
+    "ipa_alert:f4bb6b5d6c21d4c3",
+    "ipa_alert:5f57844f74f33471",
+    "ipa_alert:651278cbe813a25b",
+    "ipa_alert:aa8bcb7ddd765039",
+    "ipa_alert:b4a04653e763faae",
+    "ipa_alert:ec1a4e1c0220ae63",
+    "ipa_alert:7a717121f0148a3d",
+    "ipa_alert:d517d2f59bb29e69",
+    "ipa_alert:35507a7f476afdac",
+    "ipa_alert:882449e54d87164f",
+    "ipa_alert:7ad5b8f6c23a50df",
+    "ipa_alert:c3be6e7d6f7f4b9b",
+    "ipa_alert:a8f5bc8f15f562d2",
+    "ipa_alert:45424d84c7c85684",
+    "ipa_alert:49db0a7add15e447",
+    "ipa_alert:59b7c3ab87d31065",
+    "ipa_alert:4c5f98a79bddfbcb",
+    "ipa_alert:84dbaebc7b01b94e"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
-      "etag": "\"13ebec-662cfc8fc6380\"",
-      "last_modified": "Thu, 17 Dec 2026 08:00:30 GMT"
+      "etag": "\"13ebec-662dfb5f18f80\"",
+      "last_modified": "Fri, 18 Dec 2026 03:00:30 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"7af5589f8b5d7543cb39c9b6b7f91ee98b42af0a\"",
-      "last_modified": "Fri, 18 Dec 2026 00:00:26 GMT"
+      "etag": "\"e958bfe758b38c666dcd5933be6d72e11ed9e186\"",
+      "last_modified": "Fri, 18 Dec 2026 01:00:04 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"5045-662cef1285040\"",
-      "last_modified": "Thu, 17 Dec 2026 07:00:09 GMT"
+      "etag": "\"5045-662de1ca374c0\"",
+      "last_modified": "Fri, 18 Dec 2026 01:06:03 GMT"
     },
     "https://www.ipa.go.jp/security/alert-rss.rdf": {
-      "last_modified": "Thu, 17 Dec 2026 08:59:12 GMT"
+      "last_modified": "Fri, 18 Dec 2026 03:03:30 GMT"
     },
     "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": {
       "etag": "\"1c53a9-6607c919f18b0\"",
