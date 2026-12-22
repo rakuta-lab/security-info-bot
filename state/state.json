@@ -1,21 +1,5 @@
 {
   "seen_ids": [
-    "jvn_new:146c57b6a9e37004",
-    "jvn_new:e10abab3c74a14cb",
-    "jvn_new:45b091a956ee39c5",
-    "jvn_new:0a6deabb96cb210e",
-    "jvn_new:c890a374f13c0914",
-    "jvn_new:53bacea2068933cf",
-    "jvn_new:ea22ac72d82e04de",
-    "jvn_new:c843610165421d71",
-    "jvn_new:119efd7960af93cf",
-    "jvn_new:24cb82f9eaee7700",
-    "jvn_new:1955eefa8776034d",
-    "jvn_new:78de5f6abce4ec92",
-    "jvn_new:d0b94ea07f3e6d75",
-    "jvn_new:a7bf54950ba86fd5",
-    "jvn_new:0356ac083c37c372",
-    "jvn_new:a61786f17ac268e8",
     "jvn_new:07f0fc2e8f8cf4f0",
     "jvn_new:c27c36f6a74c7c76",
     "jvn_new:74e6657593e78d82",
@@ -4999,16 +4983,32 @@
     "jvn_new:dc52e882550e62e8",
     "jvn_new:ddc59175e22f8dcc",
     "jvn_advisory:01cefa11a974d09b",
-    "jvn_advisory:799a59b9cd0b8dff"
+    "jvn_advisory:799a59b9cd0b8dff",
+    "jvn_new:a74c4573fd6c4ac7",
+    "jvn_new:991983cd61978a09",
+    "jvn_advisory:c2b8aac1a08ebfb7",
+    "jvn_advisory:f62bfb32adb72d1f",
+    "scannet_security:476447eaf65de6a6",
+    "scannet_security:ad1a64ed5fa30966",
+    "scannet_security:d7bdf526ff1d720a",
+    "scannet_security:2e12cbbf40f176d2",
+    "scannet_security:b92147e1f863c955",
+    "scannet_security:945e28cbb1aa0261",
+    "scannet_security:5b08203843e7dac9",
+    "scannet_security:a47d1885c9b3012f",
+    "scannet_security:1a22cf5a0c9dc70e",
+    "scannet_security:f8980c7d5a51e4e4",
+    "scannet_security:641c3183ea5fad2b",
+    "scannet_security:1322c7cf865d25ca"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
-      "etag": "\"1173bf-663204059e380\"",
-      "last_modified": "Mon, 21 Dec 2026 08:00:30 GMT"
+      "etag": "\"117319-663302d3fcd40\"",
+      "last_modified": "Tue, 22 Dec 2026 03:00:29 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"29ddfeca116b1b106e03958a783e62d81651e21f\"",
-      "last_modified": "Mon, 21 Dec 2026 03:30:04 GMT"
+      "etag": "\"3cd4135f3fdd4bdca2b6b0bce43c8015775e1b9d\"",
+      "last_modified": "Tue, 22 Dec 2026 03:00:07 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
       "etag": "\"5066-6631f1897c700\"",
