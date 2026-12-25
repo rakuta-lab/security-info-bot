@@ -1,20 +1,5 @@
 {
   "seen_ids": [
-    "jpcert:c5142b81aa6c7fa2",
-    "jpcert:e0fa1dab7ea742f8",
-    "jpcert:67f6e5c01acf8a3d",
-    "jpcert:453b44f75c495e2a",
-    "jpcert:64fcbf7dd16839dc",
-    "jpcert:225a0d65ee9f6510",
-    "jpcert:71f84919dcdee93d",
-    "jpcert:7d2680c5a5f48057",
-    "scannet_security:0ba16ddf691cd6f3",
-    "scannet_security:47d73968adc86b38",
-    "scannet_security:d1d1340cf2dc65e0",
-    "scannet_security:1f3bc530ea3ce6ff",
-    "scannet_security:801389f2754c3800",
-    "scannet_security:ac3bf1c0394545ec",
-    "scannet_security:f2a9ec856d796789",
     "scannet_security:da050a246baf4b2e",
     "scannet_security:f8837edaa687cc02",
     "scannet_security:aa97258f15efda99",
@@ -4999,7 +4984,22 @@
     "scannet_security:64512351ac04f36a",
     "scannet_security:051c15bb32994a04",
     "jvn_new:40e2754c67864403",
-    "jvn_new:91d42b551543f07f"
+    "jvn_new:91d42b551543f07f",
+    "jvn_advisory:a65d13fa84267284",
+    "scannet_security:cfd13ee3e7f298d7",
+    "scannet_security:096e99513dc26115",
+    "scannet_security:2b171d9853505919",
+    "scannet_security:6e7a1f772a972ba5",
+    "scannet_security:455a8fedd4793e08",
+    "scannet_security:f31593a491a4d3a2",
+    "scannet_security:6dfb780a8a75eb81",
+    "scannet_security:a3445a7545b4d2f8",
+    "scannet_security:0bb498ebf4fcf203",
+    "scannet_security:91354d33e5d43890",
+    "scannet_security:2783509b52af075c",
+    "scannet_security:43f5b40bb7666b1e",
+    "scannet_security:82603942ad70e8e3",
+    "scannet_security:5f4367bedcdb3593"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
@@ -5007,12 +5007,12 @@
       "last_modified": "Thu, 24 Dec 2026 08:00:30 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"88079c48e60133701d7acd2df388766bc4d0f6be\"",
-      "last_modified": "Thu, 24 Dec 2026 06:30:07 GMT"
+      "etag": "\"870f09eaa140efbe4fd54abc2929a3fc530e9eea\"",
+      "last_modified": "Fri, 25 Dec 2026 01:00:05 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"5357-6635d1ee9a180\"",
-      "last_modified": "Thu, 24 Dec 2026 08:37:42 GMT"
+      "etag": "\"5357-6636b8453d140\"",
+      "last_modified": "Fri, 25 Dec 2026 01:48:13 GMT"
     },
     "https://www.ipa.go.jp/security/alert-rss.rdf": {
       "last_modified": "Tue, 22 Dec 2026 05:03:07 GMT"
