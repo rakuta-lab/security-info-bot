@@ -1,29 +1,5 @@
 {
   "seen_ids": [
-    "jvn_new:83a55cda20f4c329",
-    "jvn_new:74dc91ae14c14969",
-    "jvn_new:c4ea400946ca007a",
-    "jvn_new:2bbd4cf8dd81e6cd",
-    "jvn_new:dd3df861d7b05f99",
-    "jvn_new:3a120c31a86f3369",
-    "jvn_new:e9d3b7797e15abd1",
-    "jvn_new:558ae4841bde71ce",
-    "jvn_new:1c07324a745123d6",
-    "jvn_new:ec9d9c665400c194",
-    "jvn_new:04a181d60b3c1216",
-    "jvn_new:a72deb33b77f98f2",
-    "jvn_new:0f7537cadac42376",
-    "jvn_new:ae1277476000dfc5",
-    "jvn_new:128a1856ba48f3c8",
-    "jvn_new:00aa28f06b45cd4b",
-    "jvn_new:04014c6fcb1c73cc",
-    "jvn_new:5307d02d1ed82939",
-    "jvn_new:10c8feb862acc528",
-    "jvn_new:ed941d91cd3bff3d",
-    "jvn_new:4eba3053d7214846",
-    "jvn_new:519a5cb5077e03f0",
-    "jvn_new:211b53729e2f1d23",
-    "jvn_new:581ea9074ebe6418",
     "jvn_new:0f0436f43b184f95",
     "jvn_advisory:ed7b357fd6664011",
     "scannet_security:d04291e349664393",
@@ -4999,20 +4975,44 @@
     "scannet_security:cf69edf9c6f854c9",
     "scannet_security:29783fea1f4b2ff3",
     "scannet_security:490a36738ac21bd8",
-    "scannet_security:7192e84d36ec9f88"
+    "scannet_security:7192e84d36ec9f88",
+    "jvn_new:6ec2d9f08a16d068",
+    "jvn_new:d5a7bcf86c1413a7",
+    "jvn_new:2715d28e75cca3f8",
+    "jvn_new:df67836f78fef8fb",
+    "jvn_new:10e370f8c7e8fa83",
+    "jvn_new:33738ca0f806b122",
+    "jvn_new:890f8f9dc37d41b6",
+    "jvn_new:a6f06d6a8ad24a6d",
+    "jvn_new:50eadff5a1745352",
+    "jvn_new:be8e3ae71706a8a4",
+    "jvn_new:6ca5c2cabdb48f38",
+    "jvn_new:bcd65348b5c6d467",
+    "jvn_new:5f89aff0d004ddcb",
+    "jvn_new:1db665c8ceb21cf9",
+    "jvn_new:135426b8e17af3a3",
+    "jvn_new:84acd49abf4059d0",
+    "jvn_new:2a53feebd08cc152",
+    "jvn_new:2a27fc98c07992f0",
+    "jvn_new:0b3a7c726c535f72",
+    "jvn_new:0ba2fce8ec3ab29a",
+    "jvn_new:336ac69c24450272",
+    "jvn_new:d3c12e148c65be7c",
+    "jvn_new:4f8930b0231428b4",
+    "jvn_advisory:28419ef4004346f4"
   ],
   "http_cache": {
     "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf": {
-      "etag": "\"10ca21-66398f37565c0\"",
-      "last_modified": "Sun, 27 Dec 2026 08:00:31 GMT"
+      "etag": "\"10d0ab-663ad114cc5c0\"",
+      "last_modified": "Mon, 28 Dec 2026 08:00:31 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"2501049750050b423650154f3c30c20982732ff9\"",
-      "last_modified": "Mon, 28 Dec 2026 01:00:05 GMT"
+      "etag": "\"afae5943bb3869f85a2a836c170160b331a75ed8\"",
+      "last_modified": "Mon, 28 Dec 2026 03:15:10 GMT"
     },
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"5357-663a7f8da2c80\"",
-      "last_modified": "Mon, 28 Dec 2026 01:55:46 GMT"
+      "etag": "\"5357-663aa730bb080\"",
+      "last_modified": "Mon, 28 Dec 2026 04:53:06 GMT"
     },
     "https://www.ipa.go.jp/security/alert-rss.rdf": {
       "last_modified": "Tue, 22 Dec 2026 05:03:07 GMT"
